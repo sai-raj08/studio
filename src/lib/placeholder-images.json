@@ -41,6 +41,18 @@
       "description": "An aerial view of the company campus.",
       "imageUrl": "https://picsum.photos/seed/gallery4/1200/800",
       "imageHint": "company campus"
+    },
+    {
+      "id": "gallery-5",
+      "description": "A bustling modern office interior with employees working.",
+      "imageUrl": "https://picsum.photos/seed/gallery5/1200/800",
+      "imageHint": "modern office"
+    },
+    {
+      "id": "gallery-6",
+      "description": "A speaker presenting at a corporate event.",
+      "imageUrl": "https://picsum.photos/seed/gallery6/1200/800",
+      "imageHint": "corporate event"
     }
   ]
 }

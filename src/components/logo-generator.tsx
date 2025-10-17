@@ -8,20 +8,32 @@ import { Card, CardContent } from "@/components/ui/card";
 import { useToast } from "@/hooks/use-toast";
 import { Loader2 } from "lucide-react";
 import { Skeleton } from "./ui/skeleton";
+import { Textarea } from "./ui/textarea";
+import { Label } from "./ui/label";
 
 export function LogoGenerator() {
   const [logoDataUri, setLogoDataUri] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
+  const [logoDescription, setLogoDescription] = useState(
+    "A modern, minimalist logo for Nethra Private Limited, featuring a stylized sun with prominent sun rays. The color palette should be warm, using vibrant shades of orange and yellow to evoke energy and optimism."
+  );
   const { toast } = useToast();
 
   const handleGenerateLogo = async () => {
+    if (!logoDescription) {
+      toast({
+        title: "Description required",
+        description: "Please enter a description for the logo.",
+        variant: "destructive",
+      });
+      return;
+    }
     setIsLoading(true);
     setLogoDataUri(null);
     try {
       const result = await generateCompanyLogo({
         companyName: "Nethra Private Limited",
-        logoDescription:
-          "A modern, minimalist logo for Nethra Private Limited, featuring a stylized sun with prominent sun rays. The color palette should be warm, using vibrant shades of orange and yellow to evoke energy and optimism.",
+        logoDescription: logoDescription,
       });
       setLogoDataUri(result.logoDataUri);
     } catch (error) {
@@ -37,6 +49,20 @@ export function LogoGenerator() {
 
   return (
     <div className="flex flex-col items-center gap-6">
+      <div className="w-full max-w-md space-y-2">
+        <Label htmlFor="logo-description" className="font-headline">
+          Logo Description
+        </Label>
+        <Textarea
+          id="logo-description"
+          placeholder="Describe the logo you want to generate..."
+          value={logoDescription}
+          onChange={(e) => setLogoDescription(e.target.value)}
+          rows={3}
+          className="bg-background"
+        />
+      </div>
+
       <Button
         onClick={handleGenerateLogo}
         disabled={isLoading}
@@ -68,7 +94,7 @@ export function LogoGenerator() {
               />
             ) : (
               <div className="text-center text-muted-foreground p-8">
-                <p>Click the button to generate a unique logo.</p>
+                <p>Enter a description and click the button to generate a unique logo.</p>
               </div>
             )}
           </div>
