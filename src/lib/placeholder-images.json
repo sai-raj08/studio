@@ -1,6 +1,12 @@
 {
   "placeholderImages": [
     {
+      "id": "profile-picture",
+      "description": "A professional headshot.",
+      "imageUrl": "https://picsum.photos/seed/profile/400/400",
+      "imageHint": "professional headshot"
+    },
+    {
       "id": "previous-work-1",
       "description": "A modern office building facade.",
       "imageUrl": "https://picsum.photos/seed/work1/600/400",

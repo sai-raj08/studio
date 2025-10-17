@@ -1,11 +1,26 @@
 import { Button } from "@/components/ui/button";
 import { Phone, Mail } from "lucide-react";
 import Link from "next/link";
+import Image from 'next/image';
+import { PlaceHolderImages } from "@/lib/placeholder-images";
+
 
 export function Hero() {
+  const profileImage = PlaceHolderImages.find(img => img.id === 'profile-picture');
+
   return (
     <section id="home" className="relative text-center py-20 md:py-32 bg-secondary">
-      <div className="container mx-auto px-4 z-10">
+      <div className="container mx-auto px-4 z-10 flex flex-col items-center">
+        {profileImage && (
+            <Image
+                src={profileImage.imageUrl}
+                alt={profileImage.description}
+                width={150}
+                height={150}
+                data-ai-hint={profileImage.imageHint}
+                className="rounded-full mb-6 shadow-lg"
+            />
+        )}
         <h1 className="font-headline text-4xl md:text-6xl font-bold text-primary">
           Chalagonda Sai Raj Reddy
         </h1>

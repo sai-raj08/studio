@@ -5,7 +5,6 @@ import { Stats } from '@/components/sections/stats';
 import { Details } from '@/components/sections/details';
 import { PreviousWorks } from '@/components/sections/previous-works';
 import { Gallery } from '@/components/sections/gallery';
-import { LogoSection } from '@/components/sections/logo-section';
 import { Separator } from '@/components/ui/separator';
 
 export default function Home() {
@@ -21,8 +20,6 @@ export default function Home() {
         <PreviousWorks />
         <Separator className="my-12 bg-border/50 md:my-24" />
         <Gallery />
-        <Separator className="my-12 bg-border/50 md:my-24" />
-        <LogoSection />
       </main>
       <Footer />
     </div>
