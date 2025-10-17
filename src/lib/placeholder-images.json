@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "previous-work-1",
+      "description": "A modern office building facade.",
+      "imageUrl": "https://picsum.photos/seed/work1/600/400",
+      "imageHint": "office building"
+    },
+    {
+      "id": "previous-work-2",
+      "description": "Interior shot of a corporate lobby.",
+      "imageUrl": "https://picsum.photos/seed/work2/600/400",
+      "imageHint": "corporate lobby"
+    },
+    {
+      "id": "previous-work-3",
+      "description": "An urban infrastructure project at dusk.",
+      "imageUrl": "https://picsum.photos/seed/work3/600/400",
+      "imageHint": "urban infrastructure"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Company billboard in a city.",
+      "imageUrl": "https://picsum.photos/seed/gallery1/1200/800",
+      "imageHint": "city billboard"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Team photo in the office.",
+      "imageUrl": "https://picsum.photos/seed/gallery2/1200/800",
+      "imageHint": "team photo"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Close up of the company logo on a glass wall.",
+      "imageUrl": "https://picsum.photos/seed/gallery3/1200/800",
+      "imageHint": "company logo"
+    },
+    {
+      "id": "gallery-4",
+      "description": "An aerial view of the company campus.",
+      "imageUrl": "https://picsum.photos/seed/gallery4/1200/800",
+      "imageHint": "company campus"
+    }
+  ]
 }
